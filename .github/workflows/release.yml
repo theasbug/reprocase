@@ -139,7 +139,7 @@ jobs:
           case "$TAG" in *-beta*) tags="$tags,ghcr.io/theasbug/reprocase:beta" ;; esac
           echo "tags=$tags" >> "$GITHUB_OUTPUT"
       - id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: true
